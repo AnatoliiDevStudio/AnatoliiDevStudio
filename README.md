@@ -1,5 +1,5 @@
 
-# Hi, I'm Anatolii! 👋
+# Hi, I'm Anatolii!
 
 ### Unity Game Developer | C# Programmer
 
